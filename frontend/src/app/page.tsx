@@ -1,4 +1,5 @@
-
+export const instant = false;
+import GoogleSignIn from "@/components/GoogleSignIn";
 type DatabaseStatus = {
   database: string;
   status: string;
@@ -61,6 +62,10 @@ export default async function Home() {
             </span>
           </div>
         </div>
+        <div className="rounded-xl border border-slate-700 p-6">
+          <GoogleSignIn />
+        </div>
+
       </div>
     </main>
   );

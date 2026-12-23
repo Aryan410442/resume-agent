@@ -1,15 +1,15 @@
 import os
 
 from dotenv import load_dotenv
-from sqlalchemy import create_engine, text
-from sqlalchemy.orm import sessionmaker
+from sqlalchemy import create_engine
+from sqlalchemy.orm import sessionmaker, Session
 
 load_dotenv()
 
 DATABASE_URL = os.getenv("DATABASE_URL")
 
 if not DATABASE_URL:
-    raise RuntimeError("DATABASE_URL is not configured")
+    raise RuntimeError("DATABASE_URL is missing")
 
 engine = create_engine(
     DATABASE_URL,
@@ -17,14 +17,17 @@ engine = create_engine(
 )
 
 SessionLocal = sessionmaker(
+    bind=engine,
     autocommit=False,
-    autoflush=False,
-    bind=engine
+    autoflush=False
 )
 
 
-def check_database_connection():
-    with engine.connect() as connection:
-        connection.execute(text("SELECT 1"))
+def get_db():
+    db: Session = SessionLocal()
 
-    return True
+    try:
+        yield db
+
+    finally:
+        db.close()

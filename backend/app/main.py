@@ -1,6 +1,11 @@
-from fastapi import FastAPI, HTTPException
+from sqlalchemy import text
+from app.database.session import engine
+from fastapi import HTTPException
 
-from app.database.session import check_database_connection
+
+from fastapi import FastAPI
+
+from app.api.auth import router as auth_router
 
 app = FastAPI(
     title="PlacementPilot AI",
@@ -22,15 +27,30 @@ def health():
     return {"status": "healthy"}
 
 
+
+app.include_router(auth_router)
+
+from fastapi.middleware.cors import CORSMiddleware
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+
+
 @app.get("/health/db")
 def database_health():
-
     try:
-        check_database_connection()
+        with engine.connect() as connection:
+            connection.execute(text("SELECT 1"))
 
         return {
-            "database": "connected",
-            "status": "healthy"
+            "status": "connected",
+            "database": "PostgreSQL"
         }
 
     except Exception:
