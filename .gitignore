@@ -17,3 +17,6 @@ out/
 
 # OS
 .DS_Store
+
+# Uploaded resume files
+backend/storage/

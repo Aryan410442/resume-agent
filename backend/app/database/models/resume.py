@@ -1,4 +1,5 @@
-from sqlalchemy import String, ForeignKey
+
+from sqlalchemy import String, ForeignKey, Integer
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.database.base import Base
@@ -26,6 +27,22 @@ class Resume(Base):
 
     target_role: Mapped[str] = mapped_column(
         String(100),
+        nullable=False
+    )
+
+    # New fields for PDF storage
+    file_path: Mapped[str] = mapped_column(
+        String(500),
+        nullable=False
+    )
+
+    content_type: Mapped[str] = mapped_column(
+        String(100),
+        nullable=False
+    )
+
+    file_size: Mapped[int] = mapped_column(
+        Integer,
         nullable=False
     )
 
