@@ -1,0 +1,110 @@
+[
+    {
+      "case_id": "ai_engineer_001",
+      "target_role": "AI Engineer",
+      "resume_text": "EDUCATION: B.Tech Computer Science. TECHNICAL SKILLS: Python, C++, PyTorch, Scikit-learn, FastAPI, PostgreSQL, Docker. PROJECTS: Built an AI-powered document question-answering application using Python, FastAPI, sentence embeddings, and a vector database. Fine-tuned a small language model using LoRA and evaluated its performance on a custom dataset. EXPERIENCE: Developed REST APIs and integrated machine learning models into web applications.",
+      "expected_skills": [
+        "Python",
+        "C++",
+        "PyTorch",
+        "Scikit-learn",
+        "FastAPI",
+        "PostgreSQL",
+        "Docker",
+        "LoRA"
+      ],
+      "skills_not_present": [
+        "TensorFlow",
+        "Kubernetes",
+        "AWS",
+        "Azure"
+      ],
+      "expected_additional_skills": [
+        "REST APIs",
+        "sentence embeddings",
+        "vector database"
+    ]
+    
+    },
+    {
+        "case_id": "backend_developer_001",
+        "target_role": "Backend Developer",
+        "resume_text": "EDUCATION: B.Tech Computer Science. SKILLS: Python, Java, FastAPI, Django, PostgreSQL, Redis, Docker, REST APIs, Git. PROJECTS: Developed a task management REST API using FastAPI and PostgreSQL. Implemented JWT authentication, role-based access control, Redis caching, and Docker-based deployment. EXPERIENCE: Built backend services and integrated third-party APIs.",
+        "expected_skills": [
+          "Python",
+          "Java",
+          "FastAPI",
+          "Django",
+          "PostgreSQL",
+          "Redis",
+          "Docker",
+          "REST APIs",
+          "Git",
+          "JWT"
+        ],
+        "expected_additional_skills": [
+          "role-based access control",
+          "Redis caching",
+          "API integration"
+        ],
+        "skills_not_present": [
+          "Kubernetes",
+          "TensorFlow",
+          "PyTorch",
+          "AWS"
+        ]
+      },
+      {
+        "case_id": "frontend_developer_001",
+        "target_role": "Frontend Developer",
+        "resume_text": "EDUCATION: B.Tech Information Technology. SKILLS: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Redux, Git. PROJECTS: Built a responsive e-commerce frontend using React and TypeScript. Implemented product filtering, shopping cart state management using Redux, and reusable UI components. Integrated frontend pages with REST APIs.",
+        "expected_skills": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "TypeScript",
+          "React",
+          "Next.js",
+          "Tailwind CSS",
+          "Redux",
+          "Git",
+          "REST APIs"
+        ],
+        "expected_additional_skills": [
+          "responsive design",
+          "state management",
+          "reusable UI components"
+        ],
+        "skills_not_present": [
+          "Django",
+          "PyTorch",
+          "Kubernetes",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "case_id": "entry_level_001",
+        "target_role": "AI Engineer",
+        "resume_text": "EDUCATION: B.Tech Computer Science student. SKILLS: Python, basic SQL, Git. PROJECTS: Created a simple calculator using Python and a student record management program using Python and SQL. COURSEWORK: Completed introductory programming and database courses.",
+        "expected_skills": [
+          "Python",
+          "SQL",
+          "Git"
+        ],
+        "expected_additional_skills": [
+          "database fundamentals"
+        ],
+        "skills_not_present": [
+          "PyTorch",
+          "TensorFlow",
+          "Docker",
+          "Kubernetes",
+          "LangChain",
+          "AWS"
+        ]
+      }
+  ]
+ 
+
+   
+  

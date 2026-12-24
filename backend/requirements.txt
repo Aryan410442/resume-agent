@@ -3,3 +3,9 @@ alembic
 pwdlib[argon2]
 PyJWT[crypto]
 google-auth
+python-multipart 
+pymupdf
+
+langchain
+langchain-groq
+python-dotenv
